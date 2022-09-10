@@ -1,0 +1,9 @@
+# Overview
+We are building a Unity based 2D top-down puzzle game. This game will be Halloween themed, and the story will take place over the course of Halloween day. The player will be tasked with different puzzles to “save” Halloween for the town. This game will be mainly aimed toward players who enjoy immersing themselves in a story while solving puzzles.
+The storyline will include linear progression from room to room. Once the player solves the room’s puzzle, they can move forward to the next room. With a limited map and no option to go back, the player is motivated to explore as much as they can and take their time interacting with each room’s elements.
+# Requirements
+To develop the game, we will be using Unity. We will also be using C# in Visual Studio for scripting events such as character movement. For the assets, a variety of open-source art sites, as well as Adobe Photoshop, will be used. Testing will be performed regularly throughout the game’s development. Although the UX designer will be responsible for a majority of the testing, each of the team members will thoroughly test their own code and elements. After development, the game will be mainly available on PC with minimal system requirements.
+ 
+# Feasibility
+Although our UI designer has some experience with the Unity software, our main disadvantage will be our team’s overall lack of experience with game development and Unity. To help us learn, there is an abundance of online resources for Unity based projects. As a team, our main strength will be our ample experience coding in C#. Overall, our main concerns are time constraints and the learning curves that come with learning new software. However, with the proper time management and dedication, we are confident that we can deliver an exciting final project.
+
