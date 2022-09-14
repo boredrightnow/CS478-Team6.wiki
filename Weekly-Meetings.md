@@ -20,13 +20,16 @@ Duration: 60 minutes
 Absent: N/A
 Meeting Summary:
  - What have you done? 
+
 Finalized project presentation.
 
 - What are you working on? 
+
 Finding assets.
 Practicing with Unity.
 Developing story.
 
- 	- What do you plan to do next? 
-	Creating User Story
+ - What do you plan to do next? 
+
+Creating User Story
 
