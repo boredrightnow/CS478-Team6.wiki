@@ -1,4 +1,4 @@
-### Meeting 1 -- Week 3
+## Meeting 1 -- Week 3
 Meeting Date: Sept. 6, 2022
 Duration: 75 minutes
 Absent: N/A
