@@ -2,6 +2,7 @@
 Meeting Date: Sept. 6, 2022
 Duration: 75 minutes
 Absent: N/A
+
 Meeting Summary:
  - What have you done? 
 Figuring out the type of game we want to make.
