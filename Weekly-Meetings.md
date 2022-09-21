@@ -54,4 +54,34 @@ Developing the game's story.
 Creating User Story.
 
 ***
+## Meeting 3 - Week 5
+
+Meeting Date: Sept. 20, 2022
+
+Duration: 60 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+ **- What have we done?**
+
+Given GitHub access to all members.
+
+Completed the User Stories.
+
+**- What are we working on?**
+
+Putting the User Stories onto the GitHub.
+
+Writing the overall story.
+
+ **- What do we plan to do next?** 
+
+Import found assets into Unity.
+
+Start work on basic character movement and level design.
+
+***
+
 
