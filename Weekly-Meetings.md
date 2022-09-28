@@ -83,5 +83,38 @@ Import found assets into Unity.
 Start work on basic character movement and level design.
 
 ***
+## Meeting 4 - Week 6
+
+Meeting Date: Sept. 27, 2022
+
+Duration: 75 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?**
+
+Discussed level design
+
+Looked at basic level design and character movement
+
+Adjusting User Stories to requirements
+
+Adding User Stories GitHub page
+
+**- What are we working on?** 
+
+Uploading stuff to GitHub
+
+Looking for sounds
+
+Working on storyline and level designs
+
+**- What do we plan to do next?**
+
+UI mockups
+
+***
 
 
