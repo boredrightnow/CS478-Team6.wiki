@@ -27,7 +27,7 @@ We are preparing the team project proposal presentation.
 
 ***
 
-## Meeting 2 - Week 4
+## Meeting 2 -- Week 4
 
 Meeting Date: Sept. 13, 2022
 
@@ -54,7 +54,7 @@ Developing the game's story.
 Creating User Story.
 
 ***
-## Meeting 3 - Week 5
+## Meeting 3 -- Week 5
 
 Meeting Date: Sept. 20, 2022
 
@@ -83,7 +83,7 @@ Import found assets into Unity.
 Start work on basic character movement and level design.
 
 ***
-## Meeting 4 - Week 6
+## Meeting 4 -- Week 6
 
 Meeting Date: Sept. 27, 2022
 
@@ -114,6 +114,33 @@ Working on storyline and level designs
 **- What do we plan to do next?**
 
 UI mockups
+
+***
+## Meeting 5 -- Week 7
+
+Meeting Date: Oct. 4, 2022
+
+Duration: 80 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?** 
+
+UML Class Design
+
+UML Component Design
+
+**- What are we working on?**
+
+UI Mockup Design
+
+Choosing sounds
+
+**- What do we plan to do next?** 
+
+Start coding!!!!
 
 ***
 
