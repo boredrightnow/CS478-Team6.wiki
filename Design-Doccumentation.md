@@ -1,6 +1,6 @@
 ## Class Diagram
 
-![UML Class Diagram CS478](https://user-images.githubusercontent.com/113217842/194731350-d54c39ad-df88-4dbd-98c0-d5da3c44e839.png)
+![UML Class Diagram CS478 (1)](https://user-images.githubusercontent.com/113217842/194731612-7c224784-f336-42f4-b94b-37d94fb9b574.png)
 
 ## Component Diagram
 
