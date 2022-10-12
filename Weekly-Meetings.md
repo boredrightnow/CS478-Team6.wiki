@@ -143,5 +143,36 @@ Choosing sounds
 Start coding!!!!
 
 ***
+## Meeting 6 -- Week 8
+
+Meeting Date: Oct. 11, 2022
+
+Duration: 60 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?** 
+
+Discussed story beats
+
+Discussed puzzles
+
+**- What are we working on?**
+
+Map skeleton
+
+Basic UI
+
+**- What do we plan to do next?**
+
+Get coding
+
+***
+
+
+
+
 
 
