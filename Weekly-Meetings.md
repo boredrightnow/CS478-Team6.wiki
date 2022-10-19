@@ -171,6 +171,38 @@ Get coding
 
 ***
 
+## Meeting 7 -- Week 9
+
+Meeting Date: Oct. 18, 2022
+
+Duration: 80 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?** 
+
+Troubleshooted issues with Unity and GitHub
+
+**- What are we working on?**
+
+Map skeleton
+
+Basic UI
+
+Getting music to work
+
+Essentially keep working on Code 1
+ 
+**- What do we plan to do next?**
+ 
+Lab 5
+
+
+***
+
+
 
 
 
