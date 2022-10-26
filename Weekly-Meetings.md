@@ -202,9 +202,32 @@ Lab 5
 
 ***
 
+## Meeting 8 -- Week 10
 
+Meeting Date: Oct. 25, 2022
 
+Duration: 80 minutes
 
+Absent: N/A
 
+### Meeting Summary:
+ 
+**- What have we done?**
 
+Troubleshot issues with Unity and GitHub
 
+Worked on player movement and scene changing
+
+**- What are we working on?**
+
+Map
+
+Music/sounds
+
+Dialogue
+
+**- What do we plan to do next?**
+
+Code 1 presentation
+
+***
