@@ -231,3 +231,30 @@ Dialogue
 Code 1 presentation
 
 ***
+
+## Meeting 9 -- Week 11
+
+Meeting Date: Nov. 1, 2022
+
+Duration: 90 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?**
+ 
+Made presentation
+
+**- What are we working on?**
+
+Finalizing Code 1
+ 
+**- What do we plan to do next?**
+ 
+Present Code 1
+
+Start Code 2
+
+
+***
