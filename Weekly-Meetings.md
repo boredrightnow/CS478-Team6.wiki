@@ -258,3 +258,37 @@ Start Code 2
 
 
 ***
+
+## Meeting 10 -- Week 12
+
+Meeting Date: Nov. 6, 2022
+
+
+Duration: 60 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?**
+
+Delegated presentation slides
+
+Discussed project issues
+
+**- What are we working on?**
+ 
+Starting Code 2
+
+Making Forest and Cave map
+
+Implementing NPCs
+
+**- What do we plan to do next?**
+
+Figure out new puzzles
+
+Deciding on the game ending
+
+
+***
