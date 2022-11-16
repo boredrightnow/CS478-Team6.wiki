@@ -292,3 +292,37 @@ Deciding on the game ending
 
 
 ***
+
+## Meeting 11 -- Week 13
+
+Meeting Date: Nov. 15, 2022
+
+Duration: 65 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?**
+
+Cooked up dialogue
+
+Put in NPCs
+
+**- What are we working on?**
+
+Fixing NPC and implementing dialogue
+
+Putting in walking sounds
+
+Making Cave scenes
+
+**- What do we plan to do next?**
+
+Code cave mechanics
+
+Final boss stuff
+
+Wrap up code 2
+
+***
