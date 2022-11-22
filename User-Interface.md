@@ -1,5 +1,4 @@
-![titlescreen](https://user-images.githubusercontent.com/93791014/194735080-c583c642-d6bc-42ff-b370-70b6b3b84c4c.png)
-_Sample title screen_
+![titlescreen](https://user-images.githubusercontent.com/93791014/203186289-917af554-b322-4b20-85e8-b41de9ba150e.png)
 
 ![pausescreen](https://user-images.githubusercontent.com/93791014/194735087-9ced755e-65f1-4c8c-ab14-25ac0b72186f.png)
 _Sample pause screen_
