@@ -326,3 +326,37 @@ Final boss stuff
 Wrap up code 2
 
 ***
+
+## Meeting 12 -- Week 14
+
+Meeting Date: Nov. 22, 2022
+
+Duration: 60 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?**
+
+Put in walking sounds
+
+Made final scenes
+
+**- What are we working on?**
+ 
+Fixing issues with text boxes
+
+Finding final songs
+
+Building final cutscenes
+
+Finding candy assets
+
+**- What do we plan to do next?**
+
+Wrap up code 2
+
+Complete remaining issues
+
+***
