@@ -360,3 +360,34 @@ Wrap up code 2
 Complete remaining issues
 
 ***
+## Meeting 13 -- Week 15
+
+Meeting Date: Nov. 29, 2022
+
+Duration: 140 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?**
+
+Fixed text boxes
+
+Discussed issues and workshopped solutions
+
+Made the SPOOKIEST presentation
+
+**- What are we working on?** 
+
+Finalizing dialogue
+
+Finalizing level design
+
+Finalizing sound design
+
+**- What do we plan to do next?**
+
+Give Code 2 presentation
+
+***
