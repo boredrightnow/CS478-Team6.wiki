@@ -391,3 +391,25 @@ Finalizing sound design
 Give Code 2 presentation
 
 ***
+
+## Last Meeting -- Week 16
+
+Meeting Date: Dec. 6, 2022
+
+Duration: 70 minutes
+
+Absent: N/A
+
+### Meeting Summary:
+
+**- What have we done?**
+ 
+Added in final cutscenes
+
+Divided up presentation duties
+
+Added in final touches
+
+**- What are we working on?**
+ 
+Presenting Code 2
